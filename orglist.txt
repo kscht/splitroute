@@ -25,3 +25,5 @@ tutao.de
 cesnet.cz
 hostsailor.com
 retn.net
+meta.com
+wikimediafoundation.org
